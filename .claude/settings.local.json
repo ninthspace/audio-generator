@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git ls-tree:*)",
+      "WebSearch",
+      "Bash(uv run python:*)",
+      "Bash(open:*)"
+    ]
+  }
+}

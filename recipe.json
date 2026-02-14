@@ -1,0 +1,464 @@
+{
+  "bpm": 141,
+  "sample_rate": 44100,
+  "bars": 4,
+  "loops": [
+    {
+      "name": "chop_shop",
+      "layers": [
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/22_AT_Sector_Percussion_-_Grain_132.wav",
+          "slice": [0.035, 0.18],
+          "steps": 16,
+          "pattern": [1,0,0,0, 1,0,0,0, 1,0,0,0, 1,0,0,1],
+          "velocity": [1.0,0,0,0, 0.85,0,0,0, 0.95,0,0,0, 0.8,0,0,0.5],
+          "pitch_semitones": -3,
+          "gain_db": -2.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "compressor",
+              "threshold_db": -10,
+              "ratio": 5.0
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/22_AT_Sector_Percussion_-_Grain_132.wav",
+          "slice": [0.592, 0.697],
+          "steps": 16,
+          "pattern": [0,0,0,0, 1,0,0,1, 0,0,0,0, 1,0,1,0],
+          "velocity": [0,0,0,0, 0.9,0,0,0.55, 0,0,0,0, 0.85,0,0.6,0],
+          "pitch_semitones": 0,
+          "gain_db": -4.0,
+          "reverse": false,
+          "effects": []
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/22_AT_Sector_Percussion_-_Grain_132.wav",
+          "slice": [2.171, 2.287],
+          "steps": 16,
+          "pattern": [0,0,1,0, 0,0,1,0, 0,0,1,0, 0,1,0,0],
+          "velocity": [0,0,0.6,0, 0,0,0.5,0, 0,0,0.65,0, 0,0.45,0,0],
+          "pitch_semitones": 5,
+          "gain_db": -6.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "highpass",
+              "cutoff_hz": 2000
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/79_AT_Modal_Modular_Perc_-_Character.wav",
+          "slice": [0.639, 0.755],
+          "steps": 16,
+          "pattern": [0,0,0,1, 0,0,0,0, 0,0,0,1, 0,0,0,0],
+          "velocity": [0,0,0,0.5, 0,0,0,0, 0,0,0,0.55, 0,0,0,0],
+          "pitch_semitones": 0,
+          "gain_db": -5.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "reverb",
+              "room_size": 0.2,
+              "wet_level": 0.1
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "type": "compressor",
+          "threshold_db": -14,
+          "ratio": 3.5
+        },
+        {
+          "type": "limiter",
+          "threshold_db": -1.0
+        }
+      ]
+    },
+    {
+      "name": "swell_pulse",
+      "layers": [
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/HDVA_Swell_Chord_Bmin7.wav",
+          "slice": [13.0, 15.0],
+          "steps": 8,
+          "pattern": [1,0,0,1, 0,0,1,0],
+          "velocity": [0.8,0,0,0.6, 0,0,0.7,0],
+          "pitch_semitones": 0,
+          "gain_db": -4.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "reverb",
+              "room_size": 0.5,
+              "wet_level": 0.25
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/HDVA_Swell_Chord_Dmaj7.wav",
+          "slice": [14.0, 16.0],
+          "steps": 8,
+          "pattern": [0,0,1,0, 0,1,0,0],
+          "velocity": [0,0,0.65, 0, 0,0.55,0,0],
+          "pitch_semitones": 0,
+          "gain_db": -5.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "reverb",
+              "room_size": 0.6,
+              "wet_level": 0.3
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/HDVA_Swell_Chord_Bmin7.wav",
+          "slice": [15.5, 17.0],
+          "steps": 16,
+          "pattern": [0,0,0,0, 0,0,0,0, 0,0,0,0, 0,0,0,1],
+          "velocity": [0,0,0,0, 0,0,0,0, 0,0,0,0, 0,0,0,0.4],
+          "pitch_semitones": -12,
+          "gain_db": -8.0,
+          "reverse": true,
+          "effects": [
+            {
+              "type": "reverb",
+              "room_size": 0.9,
+              "wet_level": 0.6
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "type": "limiter",
+          "threshold_db": -2.0
+        }
+      ]
+    },
+    {
+      "name": "lead_scatter",
+      "layers": [
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/BOS_MMT_Synth_Lead_One_Shot_High_F.wav",
+          "slice": [0.0, 0.07],
+          "steps": 32,
+          "pattern": [1,0,1,0, 0,0,0,0, 1,0,0,1, 0,0,0,0, 0,1,0,0, 1,0,1,0, 0,0,0,0, 1,0,0,0],
+          "velocity": [0.8,0,0.5,0, 0,0,0,0, 0.7,0,0,0.4, 0,0,0,0, 0,0.6,0,0, 0.75,0,0.45,0, 0,0,0,0, 0.65,0,0,0],
+          "pitch_semitones": 0,
+          "gain_db": -5.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "delay",
+              "delay_seconds": 0.106,
+              "feedback": 0.35,
+              "mix": 0.25
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/BOS_MMT_Synth_Lead_One_Shot_High_F.wav",
+          "slice": [0.2, 0.5],
+          "steps": 16,
+          "pattern": [0,0,0,0, 1,0,0,0, 0,0,0,0, 0,0,1,0],
+          "velocity": [0,0,0,0, 0.5,0,0,0, 0,0,0,0, 0,0,0.45,0],
+          "pitch_semitones": -7,
+          "gain_db": -8.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "lowpass",
+              "cutoff_hz": 3000
+            },
+            {
+              "type": "reverb",
+              "room_size": 0.7,
+              "wet_level": 0.4
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/BOS_MMT_FX_Faller_One_Shot_Waterfall.wav",
+          "slice": [0.0, 0.4],
+          "steps": 16,
+          "pattern": [0,0,0,0, 0,0,0,0, 0,0,0,0, 1,0,0,0],
+          "velocity": [0,0,0,0, 0,0,0,0, 0,0,0,0, 0.5,0,0,0],
+          "pitch_semitones": 0,
+          "gain_db": -6.0,
+          "reverse": true,
+          "effects": [
+            {
+              "type": "reverb",
+              "room_size": 0.8,
+              "wet_level": 0.5
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "type": "compressor",
+          "threshold_db": -12,
+          "ratio": 3.0
+        },
+        {
+          "type": "limiter",
+          "threshold_db": -1.5
+        }
+      ]
+    },
+    {
+      "name": "deep_grain",
+      "layers": [
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/79_AT_Modal_Modular_Perc_-_Character.wav",
+          "slice": [0.255, 0.38],
+          "steps": 32,
+          "pattern": [1,0,0,0, 0,1,0,0, 1,0,0,1, 0,0,0,0, 1,0,0,0, 0,0,1,0, 0,1,0,0, 1,0,0,0],
+          "velocity": [0.7,0,0,0, 0,0.5,0,0, 0.65,0,0,0.4, 0,0,0,0, 0.6,0,0,0, 0,0,0.55,0, 0,0.45,0,0, 0.7,0,0,0],
+          "pitch_semitones": 0,
+          "gain_db": -4.0,
+          "reverse": false,
+          "effects": []
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/79_AT_Modal_Modular_Perc_-_Character.wav",
+          "slice": [1.149, 1.254],
+          "steps": 32,
+          "pattern": [0,0,1,0, 0,0,0,1, 0,0,0,0, 1,0,0,0, 0,0,0,1, 0,0,0,0, 1,0,0,0, 0,0,1,0],
+          "velocity": [0,0,0.45,0, 0,0,0,0.4, 0,0,0,0, 0.5,0,0,0, 0,0,0,0.42, 0,0,0,0, 0.48,0,0,0, 0,0,0.4,0],
+          "pitch_semitones": 3,
+          "gain_db": -6.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "bitcrush",
+              "bit_depth": 12
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/BOS_MMT_125_Synth_Pad_Loop_Release_Cm.wav",
+          "slice": [0.36, 1.08],
+          "steps": 8,
+          "pattern": [1,0,0,0, 0,0,0,0],
+          "velocity": [0.5,0,0,0, 0,0,0,0],
+          "pitch_semitones": -12,
+          "gain_db": -10.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "lowpass",
+              "cutoff_hz": 800
+            },
+            {
+              "type": "reverb",
+              "room_size": 0.7,
+              "wet_level": 0.35
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "type": "compressor",
+          "threshold_db": -15,
+          "ratio": 4.0
+        },
+        {
+          "type": "limiter",
+          "threshold_db": -1.0
+        }
+      ]
+    },
+    {
+      "name": "atmosphere_cut",
+      "layers": [
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/HDVA_LongAtmosphere_Dmin_01.wav",
+          "slice": [12.0, 14.5],
+          "steps": 8,
+          "pattern": [1,0,0,0, 0,0,0,0],
+          "velocity": [0.6,0,0,0, 0,0,0,0],
+          "pitch_semitones": 0,
+          "gain_db": -6.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "reverb",
+              "room_size": 0.8,
+              "wet_level": 0.4
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/HDVA_LongAtmosphere_Dmin_01.wav",
+          "slice": [55.0, 57.0],
+          "steps": 8,
+          "pattern": [0,0,0,0, 1,0,0,0],
+          "velocity": [0,0,0,0, 0.55,0,0,0],
+          "pitch_semitones": 5,
+          "gain_db": -7.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "highpass",
+              "cutoff_hz": 800
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/HDVA_LongAtmosphere_Dmin_01.wav",
+          "slice": [95.0, 97.5],
+          "steps": 8,
+          "pattern": [0,0,1,0, 0,0,1,0],
+          "velocity": [0,0,0.5,0, 0,0,0.45,0],
+          "pitch_semitones": -7,
+          "gain_db": -8.0,
+          "reverse": true,
+          "effects": [
+            {
+              "type": "lowpass",
+              "cutoff_hz": 2000
+            },
+            {
+              "type": "chorus",
+              "rate_hz": 0.3,
+              "depth": 0.5,
+              "mix": 0.3
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/BOS_MMT_FX_Faller_One_Shot_Waterfall.wav",
+          "slice": [0.0, 1.0],
+          "steps": 16,
+          "pattern": [0,0,0,0, 0,0,0,0, 1,0,0,0, 0,0,0,0],
+          "velocity": [0,0,0,0, 0,0,0,0, 0.4,0,0,0, 0,0,0,0],
+          "pitch_semitones": -5,
+          "gain_db": -8.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "delay",
+              "delay_seconds": 0.425,
+              "feedback": 0.4,
+              "mix": 0.3
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "type": "limiter",
+          "threshold_db": -2.0
+        }
+      ]
+    },
+    {
+      "name": "cascade",
+      "layers": [
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/BOS_MMT_FX_Faller_One_Shot_Waterfall.wav",
+          "slice": [0.0, 0.36],
+          "steps": 16,
+          "pattern": [1,0,0,0, 0,0,1,0, 0,0,0,0, 1,0,0,0],
+          "velocity": [0.7,0,0,0, 0,0,0.5,0, 0,0,0,0, 0.6,0,0,0],
+          "pitch_semitones": 7,
+          "gain_db": -5.0,
+          "reverse": false,
+          "effects": []
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/BOS_MMT_FX_Faller_One_Shot_Waterfall.wav",
+          "slice": [0.0, 0.36],
+          "steps": 16,
+          "pattern": [0,0,1,0, 0,0,0,1, 0,0,1,0, 0,0,0,0],
+          "velocity": [0,0,0.55,0, 0,0,0,0.4, 0,0,0.5,0, 0,0,0,0],
+          "pitch_semitones": 12,
+          "gain_db": -7.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "delay",
+              "delay_seconds": 0.213,
+              "feedback": 0.3,
+              "mix": 0.2
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/HDVA_Swell_Chord_Dmaj7.wav",
+          "slice": [14.5, 16.5],
+          "steps": 16,
+          "pattern": [1,0,0,0, 0,0,0,0, 1,0,0,0, 0,0,0,0],
+          "velocity": [0.4,0,0,0, 0,0,0,0, 0.35,0,0,0, 0,0,0,0],
+          "pitch_semitones": 0,
+          "gain_db": -10.0,
+          "reverse": false,
+          "effects": [
+            {
+              "type": "lowpass",
+              "cutoff_hz": 3000
+            },
+            {
+              "type": "reverb",
+              "room_size": 0.7,
+              "wet_level": 0.35
+            }
+          ]
+        },
+        {
+          "type": "sequenced",
+          "source": "/Users/chris/Documents/Samples/Splice/sounds/22_AT_Sector_Percussion_-_Grain_132.wav",
+          "slice": [1.033, 1.15],
+          "steps": 16,
+          "pattern": [0,1,0,0, 0,1,0,0, 0,1,0,0, 0,1,0,1],
+          "velocity": [0,0.4,0,0, 0,0.35,0,0, 0,0.42,0,0, 0,0.38,0,0.3],
+          "pitch_semitones": 0,
+          "gain_db": -5.0,
+          "reverse": false,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "type": "compressor",
+          "threshold_db": -12,
+          "ratio": 3.0
+        },
+        {
+          "type": "limiter",
+          "threshold_db": -1.5
+        }
+      ]
+    }
+  ]
+}
